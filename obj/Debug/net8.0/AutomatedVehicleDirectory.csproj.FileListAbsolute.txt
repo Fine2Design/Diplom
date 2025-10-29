@@ -1,0 +1,5 @@
+C:\Users\Andrei\source\Cursor\Diplom\obj\Debug\net8.0\AutomatedVehicleDirectory.csproj.AssemblyReference.cache
+C:\Users\Andrei\source\Cursor\Diplom\obj\Debug\net8.0\AutomatedVehicleDirectory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrei\source\Cursor\Diplom\obj\Debug\net8.0\AutomatedVehicleDirectory.AssemblyInfoInputs.cache
+C:\Users\Andrei\source\Cursor\Diplom\obj\Debug\net8.0\AutomatedVehicleDirectory.AssemblyInfo.cs
+C:\Users\Andrei\source\Cursor\Diplom\obj\Debug\net8.0\AutomatedVehicleDirectory.csproj.CoreCompileInputs.cache
